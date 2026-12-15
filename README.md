@@ -124,8 +124,8 @@ To check your own download, search this SHA-256 on [virustotal.com](https://www.
 <!-- scan:start -->
 | | |
 |---|---|
-| Latest release | `PryisceEngine-1.5.8.zip` |
-| SHA-256 | `C0D61031765E103926435F32FB1F6D984F5DC89EFB5689B6BDF8516BE1A12B95` |
+| Latest release | `PryisceEngine-1.5.9.zip` |
+| SHA-256 | `3A3B73A45CC2EF7DF494ED271DEAAA6C8B7951CAA07650D7019F2030E55058FF` |
 <!-- scan:end -->
 
 What the app does and does not do:
