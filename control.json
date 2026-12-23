@@ -1,14 +1,14 @@
 {
-    "version":  "1.5.9",
-    "minVersion":  "1.5.8",
+    "version":  "1.6.0",
+    "minVersion":  "1.6.0",
     "latest":  "9.0.0",
-    "download":  "https://github.com/pryisce/pryisce-engine/releases/download/v1.5.9/PryisceEngine-1.5.9.zip",
-    "sha256":  "3A3B73A45CC2EF7DF494ED271DEAAA6C8B7951CAA07650D7019F2030E55058FF",
+    "download":  "https://github.com/pryisce/pryisce-engine/releases/download/v1.6.0/PryisceEngine-1.6.0.zip",
+    "sha256":  "E4C33CA24315370DA62F713C5C7CD72D004C6A8D48E314CFF2F5263B468FD9BB",
     "minimum":  "3.4.1",
     "locked":  [
 
                ],
-    "serial":  1797377298,
-    "signature":  "PhJrqOCfFrHKKkqjPEmJLI6aRnsTePuk7zE78R75PtTdoslorFNMc1zt/q5yoLLEoJIzmuiuzU98jZ9QDnT+3Q==",
-    "signature2":  "z1d/WMI7KInhJ0eHMNVzBwJ6ZhC1cngPf7ZFZHiHnZaIE4VhStiTe2Kj7T6YJ+EScnUFaBgvwu2deOGtQp/TrA=="
+    "serial":  1797986290,
+    "signature":  "F6zkvSZleLJpy54sHhK38P7mJrSBf1Z1xKbeh25KUdQhpgChln5JcQPQlfmVZZ5Bds/QlEWKHt/elFRyOE99ig==",
+    "signature2":  "EbrcxNGrmqHU9mAraygFvFWMQKqbq5gFlkdF4EldvS9kcPTIKgEIch2QE1IHMxirOpeKpLIFW+22qlgDA9BxaQ=="
 }
